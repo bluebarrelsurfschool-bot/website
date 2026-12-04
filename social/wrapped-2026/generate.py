@@ -22,7 +22,7 @@ NV,SE,LI,OR,SU,PA,PE='#06222F','#028BBC','#4AC3CE','#F15A29','#FFC24A','#D8EEF2'
 S_=[]
 # 1 cover
 S_.append(slide(0,NV,'#fff',blob('width:760px;height:760px;right:-260px;top:-180px',SE)+blob('width:560px;height:560px;right:-220px;bottom:-240px',OR)+blob('width:190px;height:190px;right:110px;top:640px',SU)+doo('gulls','left:430px;top:300px;width:220px','#fff')+wm('left:70px;top:110px;width:320px')+
- '<div style="position:absolute;left:70px;top:430px"><div class="big" style="font-size:210px;margin-top:20px">Your<br>2026</div><div class="big" style="font-size:190px;margin-top:10px">%s</div></div>'%(hl('Wrapped'))))
+ '<div style="position:absolute;left:70px;top:430px"><div class="big" style="font-size:210px;margin-top:20px">Our<br>2026</div><div class="big" style="font-size:190px;margin-top:10px">%s</div></div>'%(hl('Wrapped'))))
 # 2 205 surfers
 S_.append(slide(1,OR,'#fff',blob('width:700px;height:700px;right:-250px;bottom:-200px','#D94A1C')+doo('sun','right:90px;top:150px;width:200px',NV)+
  '<div style="position:absolute;left:70px;top:330px"><div class="sub">This year we<br>coached</div><div class="big" style="font-size:460px;margin:10px 0 0 -14px;color:%s">156</div><div class="sub">surfers</div></div>'%NV))
@@ -35,7 +35,7 @@ S_.append(slide(3,NV,'#fff',blob('width:820px;height:820px;right:-320px;top:-260
 # 5 top beaches
 rows=''.join('<div style="display:flex;align-items:baseline;gap:34px;padding:30px 0;border-top:4px solid %s"><span class="big" style="font-size:150px">%d</span><span class="sub" style="font-size:80px">%s</span></div>'%(NV,n,b) for n,b in ((1,'Gwithian'),(2,'South Fistral'),(3,'Towan')))
 S_.append(slide(4,SU,NV,doo('palm','right:80px;top:120px;width:170px',NV)+
- '<div style="position:absolute;left:70px;right:70px;top:300px"><div class="sub" style="margin-bottom:40px">Your top<br>beaches</div>%s<div style="border-top:4px solid %s"></div></div>'%(rows,NV)))
+ '<div style="position:absolute;left:70px;right:70px;top:300px"><div class="sub" style="margin-bottom:40px">Our top<br>beaches</div>%s<div style="border-top:4px solid %s"></div></div>'%(rows,NV)))
 # 6 August
 S_.append(slide(5,SE,'#fff',blob('width:760px;height:760px;right:-300px;bottom:-400px',SU)+doo('sun','right:90px;top:230px;width:200px','#fff')+
  '<div style="position:absolute;left:70px;top:420px"><div class="sub">Busiest month</div><div class="big" style="font-size:250px;margin:24px 0 0 -8px">August</div><div class="sub" style="margin-top:80px;color:%s">was on repeat</div></div>'%NV))
