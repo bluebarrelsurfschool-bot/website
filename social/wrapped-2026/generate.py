@@ -33,12 +33,12 @@ S_.append(slide(2,LI,NV,blob('width:620px;height:620px;left:-240px;top:-200px','
 S_.append(slide(3,NV,'#fff',blob('width:820px;height:820px;right:-320px;top:-260px',SE)+doo('wave','left:70px;bottom:150px;width:420px',LI)+
  '<div style="position:absolute;left:70px;top:280px"><div class="big" style="font-size:470px;margin-left:-16px;color:%s">228</div><div class="sub" style="margin-top:20px">hours in the<br>Atlantic</div></div>'%SU))
 # 5 top beaches
-rows=''.join('<div style="display:flex;align-items:baseline;gap:34px;padding:30px 0;border-top:4px solid %s"><span class="big" style="font-size:150px">%d</span><span class="sub" style="font-size:80px">%s</span></div>'%(NV,n,b) for n,b in ((1,'Gwithian'),(2,'South Fistral')))
+rows=''.join('<div style="display:flex;align-items:baseline;gap:34px;padding:30px 0;border-top:4px solid %s"><span class="big" style="font-size:150px">%d</span><span class="sub" style="font-size:80px">%s</span></div>'%(NV,n,b) for n,b in ((1,'Gwithian'),(2,'South Fistral'),(3,'Towan')))
 S_.append(slide(4,SU,NV,doo('palm','right:80px;top:120px;width:170px',NV)+
  '<div style="position:absolute;left:70px;right:70px;top:300px"><div class="sub" style="margin-bottom:40px">Your top<br>beaches</div>%s<div style="border-top:4px solid %s"></div></div>'%(rows,NV)))
 # 6 August
-S_.append(slide(5,SE,'#fff',blob('width:900px;height:900px;left:-300px;bottom:-500px',SU)+doo('sun','right:90px;top:150px;width:200px','#fff')+
- '<div style="position:absolute;left:70px;top:330px"><div class="sub">Busiest month</div><div class="big" style="font-size:250px;margin:24px 0 0 -8px">August</div><div class="sub" style="margin-top:30px;color:%s">was on repeat</div></div>'%NV))
+S_.append(slide(5,SE,'#fff',blob('width:760px;height:760px;right:-300px;bottom:-400px',SU)+doo('sun','right:90px;top:230px;width:200px','#fff')+
+ '<div style="position:absolute;left:70px;top:420px"><div class="sub">Busiest month</div><div class="big" style="font-size:250px;margin:24px 0 0 -8px">August</div><div class="sub" style="margin-top:80px;color:%s">was on repeat</div></div>'%NV))
 # 7 March coldest
 S_.append(slide(6,PA,NV,blob('width:700px;height:700px;right:-260px;top:-240px','#B9E3EA')+doo('fin','left:70px;bottom:150px;width:190px',NV)+
  '<div style="position:absolute;left:70px;top:340px"><div class="sub">Coldest session</div><div class="big" style="font-size:300px;margin:24px 0 0 -10px;color:%s">March</div><div class="sm" style="margin-top:30px">And we were still out there.</div></div>'%SE))
