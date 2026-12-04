@@ -28,7 +28,7 @@ S_.append(slide(1,OR,'#fff',blob('width:700px;height:700px;right:-250px;bottom:-
  '<div style="position:absolute;left:70px;top:330px"><div class="sub">This year we<br>coached</div><div class="big" style="font-size:460px;margin:10px 0 0 -14px;color:%s">156</div><div class="sub">surfers</div></div>'%NV))
 # 3 135 beginner lessons
 S_.append(slide(2,LI,NV,blob('width:620px;height:620px;left:-240px;top:-200px','#7FD8DF')+doo('boards','right:110px;bottom:170px;width:210px',NV)+
- '<div style="position:absolute;left:70px;top:300px"><div class="big" style="font-size:460px;margin-left:-14px">230</div><div class="sub" style="margin-top:20px">surf<br>sessions</div><div class="sm" style="margin-top:34px;max-width:560px">That\'s a lot of<br>pop-ups.</div></div>'))
+ '<div style="position:absolute;left:70px;top:300px"><div class="big" style="font-size:460px;margin-left:-14px">114</div><div class="sub" style="margin-top:20px">lessons<br>taught</div><div class="sm" style="margin-top:34px;max-width:560px">That\'s a lot of<br>pop-ups.</div></div>'))
 # 4 400 hours
 S_.append(slide(3,NV,'#fff',blob('width:820px;height:820px;right:-320px;top:-260px',SE)+doo('wave','left:70px;bottom:150px;width:420px',LI)+
  '<div style="position:absolute;left:70px;top:280px"><div class="big" style="font-size:470px;margin-left:-16px;color:%s">228</div><div class="sub" style="margin-top:20px">hours in the<br>Atlantic</div></div>'%SU))
